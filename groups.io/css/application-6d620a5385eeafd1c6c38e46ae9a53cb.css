@@ -11349,6 +11349,18 @@ body.dark-mode a.badge:is(.hashtag-label-cucumber, .hashtag-label-bluejean, .has
 	color: var(--dark-mode-reverse-text-color);
 }
 
+/* groupsio.css gives every coloured variant a fixed 6px radius at all
+ * sizes; match it for the variants it doesn't define, so their btn-sm and
+ * btn-lg sizes don't fall back to BS5's size-dependent radius. */
+.btn-secondary,
+.btn-light,
+.btn-dark,
+.btn-outline-secondary,
+.btn-outline-light,
+.btn-outline-dark {
+	--bs-btn-border-radius: 6px;
+}
+
 /* The app's btn-default is light grey (#ccc, dark text; groupsio.css:808);
  * converted pages emit btn-secondary, which BS5 paints dark slate. Repaint
  * it to the app palette via the button variables, light and dark mode. */
